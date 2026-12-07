@@ -22,71 +22,15 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation ==0.66b3
-    - opentelemetry-semantic-conventions ==0.66b3
-    - opentelemetry-util-http ==0.66b3
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <2.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <3.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <3.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <3.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <3.0.0,>=1.0.0
-    # - httpx >=0.18.0
-    # - wrapt <3.0.0,>=1.0.0
-    # - httpx2 >=2.0.0
-    # - httpx >=0.18.0
-    # - wrapt <3.0.0,>=1.0.0
-    # - httpx2 >=2.0.0
-    # - httpx >=0.18.0
-    # - wrapt <3.0.0,>=1.0.0
-    # - httpx2 >=2.0.0
-    # - httpx >=0.18.0
-    # - wrapt <3.0.0,>=1.0.0
-    # - httpx2 >=2.0.0
-    # - httpx >=0.18.0
-    # - wrapt <3.0.0,>=1.0.0
-    # - httpx2 >=2.0.0
-    # - httpx >=0.18.0
+    - opentelemetry-instrumentation =={{ version }}
+    - opentelemetry-semantic-conventions =={{ version }}
+    - opentelemetry-util-http =={{ version }}
+    - wrapt >=1.0.0,<3.0.0
 
 test:
   imports:
     - opentelemetry
-    - opentelemetry.instrumentation
+    - opentelemetry.instrumentation.httpx
   commands:
     - pip check
   requires:
